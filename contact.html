@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>My Website</h2>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="todo.html">Todo List</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <h1>Contact Form</h1>
+
+    <form onsubmit="return validateForm()">
+
+        <input type="text"
+        id="name"
+        placeholder="Enter Name">
+
+        <input type="email"
+        id="email"
+        placeholder="Enter Email">
+
+        <button type="submit">
+            Submit
+        </button>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
